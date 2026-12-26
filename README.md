@@ -9,10 +9,10 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 
 | Difficulty | Solved |
 |------------|--------|
-| 🟢 Easy    | 58      |
-| 🟡 Medium  | 107     |
+| 🟢 Easy    | 57      |
+| 🟡 Medium  | 109     |
 | 🔴 Hard    | 21      |
-| **Total**  | **186**  |
+| **Total**  | **187**  |
 
 ## 🗂️ Repository Structure
 
@@ -252,6 +252,10 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 - [1008. Construct BST from Preorder Traversal](medium/1008-construct-bst-from-preorder.py)
 - [701. Insert into a Binary Search Tree](medium/701-insert-into-bst.py)
 - [450. Delete Node in a BST](medium/450-delete-node-in-bst.py)
+
+#### Graphs
+
+- [547. Number of Provinces (DFS + Union-Find)](medium/547-number-of-provinces.py)
 
 #### Dynamic Programming
 
