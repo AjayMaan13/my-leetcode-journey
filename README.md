@@ -10,9 +10,9 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy    | 57      |
-| 🟡 Medium  | 109     |
+| 🟡 Medium  | 110     |
 | 🔴 Hard    | 21      |
-| **Total**  | **187**  |
+| **Total**  | **188**  |
 
 ## 🗂️ Repository Structure
 
@@ -255,6 +255,7 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 
 #### Graphs
 
+- [200. Number of Islands (DFS + Union-Find)](medium/200-number-of-islands.py)
 - [547. Number of Provinces (DFS + Union-Find)](medium/547-number-of-provinces.py)
 
 #### Dynamic Programming
