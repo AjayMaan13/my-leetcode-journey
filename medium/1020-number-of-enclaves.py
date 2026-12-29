@@ -28,13 +28,13 @@ Related:
   695. Max Area of Island
   130. Surrounded Regions
   1254. Number of Closed Islands
-  417. Pacific Atlantic Water Flow   (also searches inward from the border)
+  417. Pacific Atlantic Water Flow
 """
 
 
 class Solution(object):
     # ─────────────────────────────────────────────────────────────────────────
-    # ❌ Attempt — my first try (kept to remember the mistake)
+    # ❌ Version 1 — my first solution (kept to remember the mistake)
     #    O(m·n) time, O(m·n) space
     #
     # The DFS is right, but it returns the largest island and ignores the edge.
@@ -70,8 +70,8 @@ class Solution(object):
         return maxE
 
     # ─────────────────────────────────────────────────────────────────────────
-    # ✅ Approach 1 — DFS from inner cells, remember if the island touches
-    #    the edge (fixed version)
+    # ✅ Version 2 — DFS from inner cells, remember if the island touches
+    #    the edge (my fixed solution)
     #    O(m·n) time, O(m·n) space
     #
     # Start only from inner cells: an island lying fully on the edge can never
@@ -110,34 +110,6 @@ class Solution(object):
 
         return total
 
-    # ─────────────────────────────────────────────────────────────────────────
-    # ✅ Approach 2 — flood from the edge, count what is left
-    #    O(m·n) time, O(m·n) space
-    #
-    # Turn the question around: sink every land cell reachable from the edge
-    # (the same move as 733 Flood Fill). Whatever land survives is enclosed.
-    # No `touches` flag and no `seen` set. It changes the grid in place.
-    # ─────────────────────────────────────────────────────────────────────────
-    def solve_v2(self, grid):
-        maxR, maxC = len(grid), len(grid[0])
-
-        # every land cell on the edge is a starting point
-        stack = [(r, c)
-                 for r in range(maxR)
-                 for c in range(maxC)
-                 if (r in (0, maxR - 1) or c in (0, maxC - 1)) and grid[r][c] == 1]
-        for r, c in stack:
-            grid[r][c] = 0
-
-        while stack:
-            r, c = stack.pop()
-            for nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
-                if 0 <= nr < maxR and 0 <= nc < maxC and grid[nr][nc] == 1:
-                    grid[nr][nc] = 0
-                    stack.append((nr, nc))
-
-        return sum(map(sum, grid))
-
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Tests
@@ -160,8 +132,7 @@ if __name__ == "__main__":
     ]
 
     s = Solution()
-    for label, fn in [("fixed DFS", s.numEnclaves), ("edge flood", s.solve_v2)]:
-        for name, grid, expected in tests:
-            got = fn([row[:] for row in grid])     # copy: solve_v2 edits in place
-            status = "✅" if got == expected else "❌"
-            print(f"{status} {label}: {name} → {got}  (expected {expected})")
+    for name, grid, expected in tests:
+        got = s.numEnclaves(grid)
+        status = "✅" if got == expected else "❌"
+        print(f"{status} {name} → {got}  (expected {expected})")
