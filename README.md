@@ -29,7 +29,8 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 │   ├── Linked-List/      - Linked list extras
 │   ├── greedy/           - Greedy & elimination problems
 │   ├── trees/            - Binary tree patterns
-│   └── bst/              - Binary search tree patterns
+│   ├── bst/              - Binary search tree patterns
+│   └── graph/            - Graph patterns
 ├── important/            - High-priority problems for revision
 │   └── bst/              - Important BST patterns
 └── README.md             - This file with topic index
@@ -355,6 +356,10 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 - [02. Predecessor and Successor in BST](Extra/bst/02.predecessor-and-successor-in-bst.py)
 - [03. BST Iterator](Extra/bst/03.bst-iterator.py)
 - [04. Merge Two BSTs](Extra/bst/04.merge-two-bsts.py)
+
+#### Extra Graph
+
+- [01. Number of Distinct Islands](Extra/graph/01.number-of-distinct-islands.py)
 
 ---
 
