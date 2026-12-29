@@ -10,9 +10,9 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy    | 58      |
-| 🟡 Medium  | 112     |
+| 🟡 Medium  | 114     |
 | 🔴 Hard    | 21      |
-| **Total**  | **191**  |
+| **Total**  | **193**  |
 
 ## 🗂️ Repository Structure
 
@@ -260,7 +260,9 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 #### Graphs
 
 - [200. Number of Islands (DFS + Union-Find)](medium/200-number-of-islands.py)
+- [130. Surrounded Regions](medium/130-surrounded-regions.py)
 - [547. Number of Provinces (DFS + Union-Find)](medium/547-number-of-provinces.py)
+- [542. 01 Matrix (DP, two passes)](medium/542-01-matrix.py)
 - [994. Rotting Oranges (Multi-source BFS)](medium/994-rotting-oranges.py)
 - [1020. Number of Enclaves](medium/1020-number-of-enclaves.py)
 
