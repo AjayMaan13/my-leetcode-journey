@@ -9,10 +9,10 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 
 | Difficulty | Solved |
 |------------|--------|
-| 🟢 Easy    | 57      |
+| 🟢 Easy    | 58      |
 | 🟡 Medium  | 110     |
 | 🔴 Hard    | 21      |
-| **Total**  | **188**  |
+| **Total**  | **189**  |
 
 ## 🗂️ Repository Structure
 
@@ -115,6 +115,10 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 
 - [700. Search in a Binary Search Tree](easy/700-search-in-bst.py)
 - [653. Two Sum IV - Input is a BST](easy/653-two-sum-iv-bst.py)
+
+#### Graphs
+
+- [733. Flood Fill](easy/733-flood-fill.py)
 
 ### 🟡 Medium Problems
 
