@@ -10,9 +10,9 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy    | 58      |
-| 🟡 Medium  | 114     |
+| 🟡 Medium  | 115     |
 | 🔴 Hard    | 21      |
-| **Total**  | **193**  |
+| **Total**  | **194**  |
 
 ## 🗂️ Repository Structure
 
@@ -262,6 +262,7 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 
 - [200. Number of Islands (DFS + Union-Find)](medium/200-number-of-islands.py)
 - [130. Surrounded Regions](medium/130-surrounded-regions.py)
+- [207. Course Schedule (Cycle detection)](medium/207-course-schedule.py)
 - [547. Number of Provinces (DFS + Union-Find)](medium/547-number-of-provinces.py)
 - [542. 01 Matrix (DP, two passes)](medium/542-01-matrix.py)
 - [994. Rotting Oranges (Multi-source BFS)](medium/994-rotting-oranges.py)
