@@ -10,9 +10,9 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy    | 58      |
-| 🟡 Medium  | 116     |
+| 🟡 Medium  | 117     |
 | 🔴 Hard    | 21      |
-| **Total**  | **195**  |
+| **Total**  | **196**  |
 
 ## 🗂️ Repository Structure
 
@@ -263,6 +263,7 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 - [200. Number of Islands (DFS + Union-Find)](medium/200-number-of-islands.py)
 - [130. Surrounded Regions](medium/130-surrounded-regions.py)
 - [207. Course Schedule (Cycle detection)](medium/207-course-schedule.py)
+- [210. Course Schedule II (Kahn's Algorithm)](medium/210-course-schedule-ii.py)
 - [785. Is Graph Bipartite? (BFS colouring)](medium/785-is-graph-bipartite.py)
 - [547. Number of Provinces (DFS + Union-Find)](medium/547-number-of-provinces.py)
 - [542. 01 Matrix (DP, two passes)](medium/542-01-matrix.py)
