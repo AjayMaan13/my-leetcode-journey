@@ -362,6 +362,7 @@ Welcome to my coding practice repository! Starting my journey to improve problem
 #### Extra Graph
 
 - [01. Number of Distinct Islands](Extra/graph/01.number-of-distinct-islands.py)
+- [02. Topological Sort (Kahn's Algorithm)](Extra/graph/02.topological-sort-kahns.py)
 
 ---
 
